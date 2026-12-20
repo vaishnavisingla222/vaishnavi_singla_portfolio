@@ -1,0 +1,139 @@
+
+.projects {
+  padding: 100px 9%;
+  background: #f8f7f1;
+}
+
+.projects .section-heading {
+  margin-bottom: 55px;
+}
+
+.projects .section-heading > span {
+  color: #a28b00;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.projects .section-heading h2 {
+  font-size: 48px;
+  margin: 12px 0;
+}
+
+.projects .section-heading h2 span {
+  color: #d6b900;
+}
+
+.projects .section-heading p {
+  color: #777;
+  font-size: 15px;
+  line-height: 1.7;
+  max-width: 500px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.project-card {
+  background: #fffefa;
+  padding: 32px;
+  border: 1px solid #eeece2;
+  border-radius: 14px;
+  transition: 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 35px rgba(0, 0, 0, 0.07);
+}
+
+.project-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.project-number {
+  color: #a28b00;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.project-category {
+  color: #888;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-align: right;
+}
+
+.project-card h3 {
+  font-size: 25px;
+  margin-bottom: 14px;
+}
+
+.project-description {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.8;
+  min-height: 100px;
+  margin-bottom: 22px;
+}
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.project-tech span {
+  background: #f8f7f1;
+  border: 1px solid #e9e5d5;
+  padding: 7px 11px;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.project-links {
+  display: flex;
+  gap: 22px;
+  padding-top: 18px;
+  border-top: 1px solid #eeece2;
+}
+
+.project-links a {
+  font-size: 13px;
+  font-weight: 700;
+  transition: color 0.2s ease;
+}
+
+.project-links a:hover {
+  color: #b59b00;
+}
+
+@media (max-width: 850px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .projects {
+    padding: 75px 6%;
+  }
+
+  .projects .section-heading h2 {
+    font-size: 38px;
+  }
+
+  .project-card {
+    padding: 24px;
+  }
+}

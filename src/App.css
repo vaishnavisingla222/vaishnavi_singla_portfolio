@@ -1,9 +1,38 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+
+/* APPLICATION LAYOUT */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
 }
 
-body {
-  font-family: Arial, sans-serif;
+main {
+  width: 100%;
+}
+
+/* GLOBAL SECTION SCROLL OFFSET */
+
+section[id] {
+  scroll-margin-top: 85px;
+}
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 9%;
+  background: #191919;
+  color: #fffefa;
+  font-size: 13px;
+}
+
+.footer a {
+  color: #f7d84b;
+}
+
+@media (max-width: 600px) {
+  .footer {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+  }
 }

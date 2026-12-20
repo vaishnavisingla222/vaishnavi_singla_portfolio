@@ -1,0 +1,241 @@
+
+/* HERO SECTION */
+
+.hero {
+  min-height: calc(100vh - 85px);
+  padding: 80px 9%;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+
+  overflow: hidden;
+  background: #fffefa;
+}
+
+/* LEFT CONTENT */
+
+.hero-content {
+  max-width: 650px;
+}
+
+/* AVAILABILITY */
+
+.availability {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  background: #f7f5ed;
+  padding: 10px 15px;
+  border-radius: 30px;
+
+  font-size: 11px;
+  letter-spacing: 1px;
+  font-weight: 700;
+
+  margin-bottom: 30px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+
+  background: #42a66c;
+  border-radius: 50%;
+}
+
+/* INTRODUCTION */
+
+.hero-greeting {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #555;
+}
+
+/* MAIN HEADING */
+
+.hero h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: clamp(45px, 5.5vw, 76px);
+  line-height: 1.12;
+  font-weight: 700;
+  letter-spacing: -2px;
+  color: #191919;
+}
+
+.hero h1 span {
+  color: #e3b600;
+}
+
+/* DESCRIPTION */
+
+.hero-description {
+  max-width: 520px;
+
+  color: #666;
+  font-size: 16px;
+  line-height: 1.9;
+
+  margin-top: 25px;
+}
+
+/* BUTTONS */
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+
+  margin-top: 32px;
+  flex-wrap: wrap;
+}
+
+.primary-button,
+.secondary-button {
+  padding: 15px 22px;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+
+  border-radius: 6px;
+
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+
+  transition: 0.3s ease;
+}
+
+.primary-button {
+  background: #f7d84b;
+  color: #191919;
+}
+
+.primary-button:hover {
+  background: #e9c32b;
+  transform: translateY(-3px);
+}
+
+.secondary-button {
+  border: 1px solid #ddd;
+  color: #191919;
+}
+
+.secondary-button:hover {
+  border-color: #d6ad19;
+}
+
+/* SOCIAL LINKS */
+
+.social-links {
+  display: flex;
+  gap: 22px;
+  margin-top: 40px;
+}
+
+.social-links a {
+  color: #555;
+  font-size: 14px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.social-links a:hover {
+  color: #d6ad19;
+}
+
+/* RIGHT VISUAL */
+
+.hero-visual {
+  width: 380px;
+  height: 430px;
+
+  position: relative;
+  flex-shrink: 0;
+}
+
+.yellow-circle {
+  position: absolute;
+
+  width: 340px;
+  height: 340px;
+
+  background: #f7d84b;
+  border-radius: 50%;
+
+  top: 35px;
+  left: 20px;
+}
+
+/* PROFILE PLACEHOLDER */
+
+/* PROFILE IMAGE */
+
+.profile-image {
+  position: absolute;
+
+  width: 290px;
+  height: 360px;
+
+  object-fit: cover;
+  object-position: center top;
+
+  border: 7px solid #fffefa;
+  border-radius: 150px 150px 15px 15px;
+
+  top: 35px;
+  left: 45px;
+
+  z-index: 2;
+}
+
+
+
+/* TABLET */
+
+@media (max-width: 900px) {
+  .hero {
+    padding: 60px 5%;
+  }
+
+  .hero-visual {
+    transform: scale(0.85);
+    transform-origin: center;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+  .hero {
+    min-height: auto;
+    flex-direction: column;
+    text-align: center;
+    padding: 55px 6%;
+  }
+
+  .hero-content {
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+    letter-spacing: -1.5px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .hero-buttons,
+  .social-links {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    transform: scale(0.85);
+    margin-top: -20px;
+  }
+}

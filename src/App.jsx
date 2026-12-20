@@ -1,9 +1,32 @@
+
+import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
+import About from "./components/About";
+import Skills from "./components/Skills";
+import Projects from "./components/Projects";
+import Experience from "./components/Experience";
+import Contacts from "./components/Contacts";
+import "./App.css";
+
 function App() {
   return (
-    <div>
-      <h1>Vaishnavi Singla</h1>
-      <p>Welcome to my Portfolio</p>
-    </div>
+    <>
+      <Navbar />
+
+      <main>
+        <Hero />
+        <About />
+        <Skills />
+        <Projects />
+        <Experience />
+        <Contacts />
+      </main>
+
+      <footer className="footer">
+        <p>© 2026 Vaishnavi Singla. All rights reserved.</p>
+        <a href="#home">Back to top ↑</a>
+      </footer>
+    </>
   );
 }
 

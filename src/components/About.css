@@ -1,0 +1,155 @@
+
+/* ABOUT SECTION */
+
+.about {
+  background: #f8f7f1;
+  padding: 100px 9%;
+}
+
+/* SECTION HEADING */
+
+.section-heading {
+  margin-bottom: 55px;
+}
+
+.section-heading > span {
+  color: #c49d13;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.section-heading h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 48px;
+  margin-top: 12px;
+  color: #191919;
+}
+
+.section-heading h2 span {
+  color: #dfb500;
+}
+
+/* ABOUT CONTENT */
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 60px;
+  align-items: center;
+}
+
+/* ABOUT TEXT */
+
+.about-text h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 29px;
+  margin-bottom: 25px;
+  color: #191919;
+}
+
+.about-text h3 span {
+  color: #d6ad19;
+}
+
+.about-text p {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 17px;
+}
+
+/* EDUCATION DETAILS */
+
+.about-details {
+  display: grid;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.about-details div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.about-details strong {
+  font-size: 13px;
+  color: #191919;
+}
+
+.about-details span {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* HIGHLIGHT CARD */
+
+.about-highlight {
+  background: #f7d84b;
+  padding: 40px;
+  border-radius: 12px;
+}
+
+.highlight-symbol {
+  font-size: 35px;
+  color: #191919;
+}
+
+.about-highlight h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 27px;
+  margin: 20px 0 12px;
+  color: #191919;
+}
+
+.about-highlight p {
+  color: #4e4526;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+/* TAGS */
+
+.highlight-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 25px;
+}
+
+.highlight-tags span {
+  background: #fff7d2;
+  padding: 9px 12px;
+  border-radius: 5px;
+
+  font-size: 11px;
+  font-weight: 600;
+  color: #191919;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 700px) {
+  .about {
+    padding: 70px 6%;
+  }
+
+  .section-heading h2 {
+    font-size: 38px;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .about-text h3 {
+    font-size: 25px;
+  }
+
+  .about-highlight {
+    padding: 30px;
+  }
+}

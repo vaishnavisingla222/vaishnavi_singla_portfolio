@@ -1,0 +1,150 @@
+
+.experience {
+  padding: 100px 9%;
+  background: #fffefa;
+}
+
+.experience .section-heading {
+  margin-bottom: 55px;
+}
+
+.experience .section-heading > span {
+  color: #a28b00;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.experience .section-heading h2 {
+  font-size: 48px;
+  margin: 12px 0;
+}
+
+.experience .section-heading h2 span {
+  color: #d6b900;
+}
+
+.experience .section-heading p {
+  color: #777;
+  font-size: 15px;
+  line-height: 1.7;
+  max-width: 520px;
+}
+
+.experience-container {
+  position: relative;
+  max-width: 850px;
+  margin: auto;
+  padding-left: 35px;
+}
+
+.experience-container::before {
+  content: "";
+  position: absolute;
+  left: 7px;
+  top: 10px;
+  bottom: 10px;
+  width: 2px;
+  background: #e9df9c;
+}
+
+.experience-card {
+  position: relative;
+  margin-bottom: 28px;
+}
+
+.experience-marker {
+  position: absolute;
+  left: -35px;
+  top: 35px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #f7d84b;
+  border: 4px solid #fffefa;
+  box-shadow: 0 0 0 2px #e2ca55;
+}
+
+.experience-content {
+  background: #f8f7f1;
+  padding: 32px;
+  border: 1px solid #eeece2;
+  border-radius: 14px;
+  transition: 0.3s ease;
+}
+
+.experience-content:hover {
+  transform: translateX(5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+}
+
+.experience-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.experience-type {
+  color: #a28b00;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.experience-date {
+  color: #888;
+  font-size: 12px;
+}
+
+.experience-content h3 {
+  font-size: 23px;
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+
+.experience-content h4 {
+  font-size: 14px;
+  color: #a28b00;
+  margin-bottom: 18px;
+}
+
+.experience-content p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+.experience-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.experience-tags span {
+  padding: 8px 12px;
+  background: #fffefa;
+  border: 1px solid #e9e5d5;
+  border-radius: 5px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+@media (max-width: 600px) {
+  .experience {
+    padding: 75px 6%;
+  }
+
+  .experience .section-heading h2 {
+    font-size: 36px;
+  }
+
+  .experience-content {
+    padding: 23px;
+  }
+
+  .experience-content h3 {
+    font-size: 19px;
+  }
+}
