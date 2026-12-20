@@ -109,7 +109,7 @@
 }
 
 .primary-button {
-  background: #f7d84b;
+  border: 1px solid #ddd;
   color: #191919;
 }
 
@@ -124,7 +124,8 @@
 }
 
 .secondary-button:hover {
-  border-color: #d6ad19;
+  background: #e9c32b;
+  transform: translateY(-3px);
 }
 
 /* SOCIAL LINKS */

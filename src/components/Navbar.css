@@ -33,10 +33,13 @@
 
 /* NAVIGATION LINKS */
 
+
+/* NAVIGATION LINKS */
+
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 30px;
+  gap: 18px;
 }
 
 .nav-links a {
@@ -44,12 +47,75 @@
   font-weight: 500;
   color: #555;
   text-decoration: none;
+  padding: 9px 13px;
+  border-radius: 7px;
+  transition: all 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #191919;
+  background: #fff3b0;
+}
+
+/* ACTIVE SECTION */
+
+
+.nav-links a {
+  font-size: 14px;
+  font-weight: 500;
+  color: #555;
+  text-decoration: none;
+  padding: 10px 2px;
+  margin: 0 6px;
+  position: relative;
   transition: color 0.3s ease;
 }
 
 .nav-links a:hover {
-  color: #d6a900;
+  color: #191919;
 }
+
+/* Yellow underline for active section */
+
+.nav-links a.active {
+  color: #191919;
+  font-weight: 700;
+}
+
+.nav-links a.active::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 3px;
+  background: #f7d84b;
+  bottom: 2px;
+  left: 0;
+  border-radius: 5px;
+}
+
+/* Smooth hover underline */
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 3px;
+  background: #f7d84b;
+  bottom: 2px;
+  left: 0;
+  border-radius: 5px;
+  transition: width 0.3s ease;
+}
+
+.nav-links a.active::after {
+  width: 100%;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+
 
 /* CONTACT BUTTON */
 

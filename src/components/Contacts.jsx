@@ -62,12 +62,12 @@ function Contacts() {
           </p>
 
           <a
-            href="mailto:YOUR_EMAIL@gmail.com"
+            href="mailto:vsingla_be24@thapar.edu"
             className="contact-detail"
           >
             <Mail size={20} />
 
-            <span>YOUR_EMAIL@gmail.com</span>
+            <span>vsingla_be24@thapar.edu</span>
 
             <ArrowUpRight size={17} />
           </a>
@@ -86,7 +86,7 @@ function Contacts() {
           </a>
 
           <a
-            href="YOUR_LINKEDIN_URL"
+            href="https://www.linkedin.com/in/vaishnavi-singla-8193442a9/"
             target="_blank"
             rel="noreferrer"
             className="contact-detail"

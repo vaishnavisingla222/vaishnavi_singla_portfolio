@@ -61,28 +61,53 @@
 
 /* EDUCATION DETAILS */
 
+
 .about-details {
   display: grid;
-  gap: 20px;
+  gap: 16px;
   margin-top: 30px;
 }
 
 .about-details div {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 7px;
+  padding: 16px 20px;
+  background: #f8f7f1;
+  border-radius: 10px;
+  border-left: 3px solid transparent;
+  transition: all 0.3s ease;
+  cursor: default;
+}
+
+.about-details div:hover {
+  transform: translateX(7px);
+  background: #fff8d9;
+  border-left-color: #f7d84b;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.06);
 }
 
 .about-details strong {
   font-size: 13px;
   color: #191919;
+  transition: color 0.3s ease;
+}
+
+.about-details div:hover strong {
+  color: #b18d00;
 }
 
 .about-details span {
   color: #777;
   font-size: 14px;
   line-height: 1.6;
+  transition: color 0.3s ease;
 }
+
+.about-details div:hover span {
+  color: #444;
+}
+
 
 /* HIGHLIGHT CARD */
 

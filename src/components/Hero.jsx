@@ -7,12 +7,8 @@ function Hero() {
   return (
     <section className="hero" id="home">
       <div className="hero-content">
-        <div className="availability">
-          <span className="status-dot"></span>
-          OPEN TO OPPORTUNITIES
-        </div>
 
-        <p className="hero-greeting">Hello, I'm Vaishnavi 👋</p>
+        <p className="hero-greeting">Hello, I'm Vaishnavi Singla 👋</p>
 
         <h1>
           Building Digital
@@ -30,36 +26,11 @@ function Hero() {
 
         <div className="hero-buttons">
           <a href="#projects" className="primary-button">
-            Explore My Work <ArrowUpRight size={18} />
+            Explore My Work 
           </a>
 
           <a href="#contact" className="secondary-button">
-            Let's Connect
-          </a>
-        </div>
-
-        <div className="social-links">
-          <a
-            href="https://github.com/vaishnavisingla222"
-            target="_blank"
-            rel="noreferrer"
-          >
-            GitHub ↗
-          </a>
-
-          <a
-            href="https://www.linkedin.com/in/vaishnavi-singla-8193442a9/"
-            target="_blank"
-            rel="noreferrer"
-          >
-            LinkedIn ↗
-          </a>
-          <a 
-          href="https://drive.google.com/file/d/1De592ns-aTxaCo5W-HlVTqjymas6upnX/view?usp=sharing"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Resume ↗
+            Let's Talk
           </a>
         </div>
       </div>
