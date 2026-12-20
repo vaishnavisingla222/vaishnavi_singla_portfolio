@@ -12,6 +12,7 @@ function Navbar() {
     ["Home", "#home"],
     ["About", "#about"],
     ["Skills", "#skills"],
+    ["DSA", "#dsa"],
     ["Projects", "#projects"],
     ["Experience", "#experience"],
     ["Contact", "#contact"]

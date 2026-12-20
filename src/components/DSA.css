@@ -1,0 +1,156 @@
+
+.dsa-section {
+  padding: 100px 8%;
+  background: #fffefa;
+}
+
+.dsa-container {
+  max-width: 1150px;
+  margin: auto;
+}
+
+.dsa-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.dsa-tag {
+  color: #a58b00;
+  background: #fff5bd;
+  padding: 8px 16px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.dsa-heading h2 {
+  font-size: 42px;
+  margin: 20px 0 12px;
+  color: #191919;
+}
+
+.dsa-heading h2 span {
+  color: #d4ae00;
+}
+
+.dsa-heading p {
+  color: #777;
+  font-size: 16px;
+  max-width: 550px;
+  margin: auto;
+  line-height: 1.7;
+}
+
+.dsa-content {
+  display: grid;
+  grid-template-columns: 0.8fr 1.5fr;
+  gap: 35px;
+  align-items: stretch;
+}
+
+.dsa-stat {
+  background: #f7d84b;
+  padding: 40px 30px;
+  border-radius: 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.dsa-stat h3 {
+  font-size: 55px;
+  margin: 18px 0 5px;
+  color: #191919;
+}
+
+.dsa-stat p {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.dsa-stat span {
+  margin-top: 8px;
+  font-size: 13px;
+  color: #4c4215;
+}
+
+.dsa-details {
+  background: #f8f7f1;
+  padding: 38px;
+  border-radius: 22px;
+}
+
+.dsa-details h3 {
+  font-size: 25px;
+  color: #191919;
+  margin-bottom: 15px;
+}
+
+.dsa-details p {
+  color: #666;
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.dsa-topics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.dsa-topics span {
+  background: white;
+  border: 1px solid #e9e5d5;
+  padding: 9px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+  color: #333;
+}
+
+.dsa-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.dsa-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #191919;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.dsa-links a:hover {
+  color: #b08e00;
+}
+
+@media (max-width: 768px) {
+  .dsa-section {
+    padding: 75px 6%;
+  }
+
+  .dsa-heading h2 {
+    font-size: 32px;
+  }
+
+  .dsa-content {
+    grid-template-columns: 1fr;
+  }
+
+  .dsa-details {
+    padding: 28px 22px;
+  }
+
+  .dsa-links {
+    flex-direction: column;
+    gap: 15px;
+  }
+}

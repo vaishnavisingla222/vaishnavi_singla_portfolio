@@ -54,6 +54,13 @@ function Hero() {
           >
             LinkedIn ↗
           </a>
+          <a 
+          href="https://drive.google.com/file/d/1De592ns-aTxaCo5W-HlVTqjymas6upnX/view?usp=sharing"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Resume ↗
+          </a>
         </div>
       </div>
 
