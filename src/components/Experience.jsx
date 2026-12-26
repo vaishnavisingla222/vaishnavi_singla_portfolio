@@ -21,30 +21,7 @@ function Experience() {
             <span></span>
           </div>
 
-          <div className="experience-content">
-            <div className="experience-top">
-              <span className="experience-type">INTERNSHIP</span>
-              <span className="experience-date">2026</span>
-            </div>
-
-            <h3>ELC Summer Internship</h3>
-            <h4>Thapar Institute of Engineering and Technology</h4>
-
-            <p>
-              Worked on an AI-driven research project focused on
-              multimodal pregnancy risk assessment by exploring
-              clinical data and ultrasound image analysis.
-            </p>
-
-            <div className="experience-tags">
-              <span>Artificial Intelligence</span>
-              <span>Machine Learning</span>
-              <span>Deep Learning</span>
-              <span>Medical Imaging</span>
-            </div>
-          </div>
-        </div>
-
+          
         <div className="experience-card">
           <div className="experience-marker">
             <span></span>
@@ -72,6 +49,29 @@ function Experience() {
               <span>Gradient Boosting</span>
               <span>Multimodal AI</span>
               <span>Medical AI</span>
+            </div>
+          </div>
+        </div>
+        <div className="experience-content">
+            <div className="experience-top">
+              <span className="experience-type">INTERNSHIP</span>
+              <span className="experience-date">2026</span>
+            </div>
+
+            <h3>ELC Summer Internship</h3>
+            <h4>Thapar Institute of Engineering and Technology</h4>
+
+            <p>
+              Worked on an AI-driven research project focused on
+              multimodal pregnancy risk assessment by exploring
+              clinical data and ultrasound image analysis.
+            </p>
+
+            <div className="experience-tags">
+              <span>Artificial Intelligence</span>
+              <span>Machine Learning</span>
+              <span>Deep Learning</span>
+              <span>Medical Imaging</span>
             </div>
           </div>
         </div>

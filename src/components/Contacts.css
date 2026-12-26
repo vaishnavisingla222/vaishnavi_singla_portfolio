@@ -79,6 +79,24 @@
   color: #a28b00;
 }
 
+/* Make all contact icons consistent */
+
+.contact-detail > svg,
+.contact-detail .social-logo {
+  width: 21px;
+  height: 21px;
+  min-width: 21px;
+  flex-shrink: 0;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.contact-detail:hover > svg,
+.contact-detail:hover .social-logo {
+  transform: scale(1.15);
+  color: #c49d00;
+}
+
+
 /* RIGHT SIDE FORM */
 .contacts-form {
   background: #fffefa;
